@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Southland-based native tree planting contractors specializing in ecological restoration, wetland projects, and large-scale native planting." />
+  <title>Treet Yourself Contracting | Native Tree Planting & Restoration</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="#" class="logo">
+        <img src="logo-contracting.png" alt="Treet Yourself Logo">
+      </a>
+      <div class="hamburger">
+        <i class="fas fa-bars"></i>
+      </div>
+      <nav class="nav-links">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact" class="btn small">Get a Quote</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-content">
+      <h1>Treet Yourself - The Complete Tree Planting Solution</h1>
+      <p class="tagline">Professional native planting across Southland & Otago — wetlands, riparian zones, shelter belts & large-scale restoration.</p>
+      <div class="hero-buttons">
+        <a href="#contact" class="btn">Request a Quote</a>
+        <a href="#projects" class="btn ghost">View Our Projects</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section light">
+    <div class="container narrow">
+      <h2>About Us</h2>
+      <p>Treet Yourself Contracting is a young, award-winning Southland-based business specializing in native tree planting and ecological restoration. Founded by passionate entrepreneurs, we deliver professional, high-survival-rate planting for wetlands, riparian zones, shelter belts, and large-scale projects.</p>
+      <div class="about-grid">
+        <div>
+          <ul class="checks">
+            <li>Native species expertise</li>
+            <li>Experienced planting crews</li>
+            <li>Full project management</li>
+            <li>Southland & Otago focus</li>
+          </ul>
+        </div>
+        <div class="award-photo">
+          <img class="award-photo" src="overview%20copy.png" alt="Treet Yourself founders with awards">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="section">
+    <div class="container">
+      <h2>Our Services</h2>
+      <div class="grid-4">
+        <div class="card">
+          <h3>Planting & Restoration</h3>
+          <p>Professional planting of native seedlings across rural, coastal, and wetland sites.</p>
+        </div>
+        <div class="card">
+          <h3>Site Preparation</h3>
+          <p>Targeted site prep, access planning, and planting layout aligned with restoration goals.</p>
+        </div>
+        <div class="card">
+          <h3>Post-Plant Maintenance</h3>
+          <p>Releasing, replacement planting, and early-stage care to protect establishment.</p>
+        </div>
+        <div class="card">
+          <h3>Project Coordination</h3>
+          <p>Clear communication with landowners, councils, and project managers.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section light">
+    <div class="container">
+      <h2>Selected Projects</h2>
+      <div class="grid-3">
+        <div class="project" data-project-id="wetlands">
+          <h3>Wetland Restoration</h3>
+          <p>Southland & Otago</p>
+        </div>
+        <div class="project" data-project-id="riparian">
+          <h3>Riparian Planting</h3>
+          <p>Stream & waterway margins</p>
+        </div>
+        <div class="project" data-project-id="plantations">
+          <h3>Large-Scale Plantations</h3>
+          <p>Hillsides, shelter belts & reforestation</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MODAL -->
+  <div id="project-modal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <img id="modal-hero" src="" alt="Project hero image">
+      <h3 id="modal-title"></h3>
+      <p id="modal-blurb"></p>
+      
+      <h4>Project Gallery</h4>
+      <div class="modal-images"></div>
+      
+      <h4>Common Native Species Used</h4>
+      <ul id="modal-species-list" class="checks"></ul>
+    </div>
+  </div>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section dark">
+    <div class="container narrow">
+      <h2>Request a Quote</h2>
+      <form class="contact-form" id="contactForm">
+        <input type="text" id="name" placeholder="Name" required>
+        <input type="email" id="email" placeholder="Email" required>
+        <input type="text" id="phone" placeholder="Phone">
+        <input type="text" id="location" placeholder="Project Location">
+        <textarea id="message" placeholder="Tell us about your project"></textarea>
+        <button type="submit" class="btn full">Send Request</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© Treet Yourself Contracting — Southland, New Zealand</p>
+      <p>
+        📞 <a href="tel:0274675725">027 467 5725</a> &nbsp;|&nbsp;
+        <a href="https://www.facebook.com/profile.php?id=61552820380797" target="_blank">Facebook</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

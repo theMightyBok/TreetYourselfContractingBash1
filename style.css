@@ -1,0 +1,490 @@
+/* =========================
+   COLOUR SYSTEM
+========================= */
+:root {
+  --black: #0a0a0a;
+  --green: #6fcf97;
+  --green-dark: #2f6b3c;
+  --yellow: #f2c94c;
+  --white: #ffffff;
+  --grey: #bdbdbd;
+}
+
+/* =========================
+   BASE RESET
+========================= */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  background: var(--black);
+  color: var(--white);
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* =========================
+   LAYOUT
+========================= */
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 0 20px;
+}
+
+.container.narrow {
+  max-width: 800px;
+}
+
+.section {
+  padding: 90px 0;
+}
+
+.section.light {
+  background: #111;
+}
+
+.section.dark {
+  background: var(--black);
+}
+
+/* =========================
+   TYPOGRAPHY
+========================= */
+h1, h2, h3, h4 {
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+h2::after {
+  content: "";
+  display: block;
+  width: 50px;
+  height: 3px;
+  background: var(--yellow);
+  margin-top: 10px;
+}
+
+p {
+  margin-bottom: 20px;
+  color: var(--grey);
+}
+
+.tagline {
+  font-size: 1.5rem;
+  margin: 1rem 0;
+}
+
+/* =========================
+   NAVIGATION
+========================= */
+.nav {
+  background: var(--black);
+  border-bottom: 1px solid #1f1f1f;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.nav-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 70px;
+}
+
+.logo img {
+  width: 150px;
+}
+
+.hamburger {
+  display: none;
+  font-size: 1.8rem;
+  cursor: pointer;
+  color: var(--green);
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.nav-links a {
+  color: var(--grey);
+  font-size: 0.95rem;
+  transition: color 0.25s ease;
+}
+
+.nav-links a:hover {
+  color: var(--green);
+}
+
+/* =========================
+   HERO
+========================= */
+.hero {
+  background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('cover copy.jpg') center/cover no-repeat;
+  min-height: 60vh;
+  display: flex;
+  align-items: center;
+  color: var(--white);
+}
+
+.hero-content {
+  max-width: 1000px;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+.btn {
+  display: inline-block;
+  padding: 14px 26px;
+  background: var(--green);
+  color: var(--black);
+  border-radius: 6px;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(111, 207, 151, 0.35);
+}
+
+.btn.ghost {
+  background: transparent;
+  border: 2px solid var(--green);
+  margin-left: 10px;
+}
+
+.btn.small {
+  padding: 8px 16px;
+  background: var(--yellow);
+  color: #000;
+}
+
+.btn.full {
+  width: 100%;
+  border: none;
+  cursor: pointer;
+}
+
+/* =========================
+   GRIDS
+========================= */
+.grid-4, .grid-3 {
+  display: grid;
+  gap: 30px;
+}
+
+.grid-4 {
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.grid-3 {
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
+
+/* =========================
+   CARDS & PROJECTS
+========================= */
+.card, .project {
+  background: #141414;
+  border: 1px solid #1f1f1f;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+  transition: all 0.25s ease;
+  text-align: center;
+}
+
+.project {
+  height: 180px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.project:hover {
+  transform: scale(1.05);
+  border-color: var(--green);
+  box-shadow: 0 0 0 2px rgba(111, 207, 151, 0.15), 0 25px 50px rgba(0, 0, 0, 0.7);
+}
+
+.project h3 {
+  margin-bottom: 8px;
+  font-size: 1.6rem;
+}
+
+.project p {
+  color: var(--grey);
+  font-size: 1rem;
+}
+
+/* =========================
+   ABOUT GRID
+========================= */
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+  margin-top: 40px;
+}
+
+.award-photo img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* =========================
+   CHECK LIST
+========================= */
+.checks li {
+  list-style: none;
+  margin-bottom: 12px;
+  color: var(--grey);
+  position: relative;
+  padding-left: 24px;
+}
+
+.checks li::before {
+  content: "✓";
+  color: var(--green);
+  position: absolute;
+  left: 0;
+}
+
+/* =========================
+   CONTACT FORM
+========================= */
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 16px;
+  border-radius: 6px;
+  border: none;
+  background: #141414;
+  color: var(--white);
+}
+
+.contact-form textarea {
+  height: 120px;
+  resize: vertical;
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+  color: #777;
+}
+
+/* =========================
+   FOOTER
+========================= */
+.footer {
+  background: #000;
+  padding: 30px 0;
+  color: var(--grey);
+}
+
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.9rem;
+}
+
+.footer a:hover {
+  color: var(--green);
+}
+
+/* =========================
+   MODAL - LARGE & IMMERSIVE
+========================= */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 1000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.9);
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.modal-content {
+  background-color: #141414;
+  padding: 60px 50px;
+  width: 90%;
+  max-width: 1400px;
+  height: auto;
+  max-height: 95vh;
+  overflow-y: auto;
+  border-radius: 20px;
+  box-shadow: 0 40px 100px rgba(0,0,0,0.9);
+  position: relative;
+}
+
+.close {
+  position: absolute;
+  top: 20px;
+  right: 30px;
+  color: var(--grey);
+  font-size: 2.5rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.close:hover {
+  color: var(--green);
+}
+
+#modal-hero {
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+  border-radius: 20px;
+  margin-bottom: 50px;
+}
+
+.modal-content h3 {
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+#modal-blurb {
+  font-size: 1.2rem;
+  line-height: 1.8;
+  color: var(--grey);
+  margin-bottom: 40px;
+  text-align: center;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.modal-content h4 {
+  color: var(--green);
+  font-size: 1.6rem;
+  margin: 50px 0 25px;
+  text-align: center;
+}
+
+.modal-images {
+  display: flex;
+  gap: 30px;
+  overflow-x: auto;
+  margin: 40px 0;
+  padding-bottom: 20px;
+  justify-content: center;
+}
+
+.modal-images img {
+  width: 450px;
+  min-width: 450px;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 16px;
+  flex-shrink: 0;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+#modal-species-list.checks {
+  columns: 2;
+  gap: 60px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+#modal-species-list.checks li {
+  margin-bottom: 16px;
+  font-size: 1.1rem;
+  break-inside: avoid;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 1024px) {
+  .modal-content {
+    padding: 50px 40px;
+  }
+  #modal-hero {
+    height: 400px;
+  }
+  .modal-images img {
+    width: 380px;
+    min-width: 380px;
+    height: 300px;
+  }
+}
+
+@media (max-width: 768px) {
+  .hamburger { display: block; }
+  
+  .nav-links {
+    position: fixed;
+    top: 70px;
+    right: -100%;
+    width: 100%;
+    height: calc(100vh - 70px);
+    background: var(--black);
+    flex-direction: column;
+    justify-content: flex-start;
+    padding-top: 4rem;
+    transition: right 0.4s ease;
+    gap: 2rem;
+  }
+  
+  .nav-links.active { right: 0; }
+  
+  .nav-links a { font-size: 1.5rem; }
+  
+  .about-grid { grid-template-columns: 1fr; }
+  
+  .hero h1 { font-size: 2.5rem; }
+  
+  .modal-content {
+    padding: 40px 20px;
+  }
+  
+  #modal-hero {
+    height: 300px;
+  }
+  
+  .modal-images img {
+    width: 100%;
+    min-width: 300px;
+    height: 250px;
+  }
+  
+  #modal-species-list.checks {
+    columns: 1;
+  }
+  
+  .modal-content h3 {
+    font-size: 2rem;
+  }
+}
